@@ -7,3 +7,15 @@ Programing - The core concept of programing -
 5 - Functions
 
 Programming Language - Programmng languages is a way to tell computer how to work we make a logic to solve our problem.
+
+pesudocode -here we write our coding plan step by step 
+why use - 
+use because we can thing problem solve without worying about syntex.
+we can find mistake without code .
+pesudocode can written by any language we known and than it is use for any language .
+ex- 
+Ask the user for two numbers
+If the first number is bigger than the second number:
+    Write the first number
+Otherwise:
+    Write the second number
