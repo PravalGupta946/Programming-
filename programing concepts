@@ -19,3 +19,10 @@ If the first number is bigger than the second number:
     Write the first number
 Otherwise:
     Write the second number
+
+Variable - variable is a name that contain the value . it is use in all language . it have some simple rule like 
+        1- can not start with number .
+        2 - can not have space in middle 
+        3- can not use dashes 
+        in readbility format we use camel case like favBook or fav_book we use these method to define variable and always use 
+        relative variable name that value can be understand its name it is best for readability.
